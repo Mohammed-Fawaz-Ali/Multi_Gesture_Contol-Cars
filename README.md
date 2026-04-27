@@ -22,15 +22,10 @@ A wireless gesture-controlled RC car where you tilt your hand to drive. An MPU60
 
 ## 🎥 Demo
 
-https://github.com/user-attachments/assets/Video
 
----
 
-## 📸 Photos
+https://github.com/user-attachments/assets/152593f2-a231-4817-b19c-4875c516191d
 
-| Transmitter (Glove) | Receiver (Car) |
-|---|---|
-| ![Transmitter glove](Image1) | ![Receiver car](Image2) |
 
 ---
 
@@ -241,21 +236,6 @@ The 15° deadzone around level prevents command jitter when the hand is nearly f
 - Also check all four GND pins are connected
 
 ---
-
-## 📁 Project Structure
-
-```
-gesture-controlled-car/
-├── transmitter/
-│   └── transmitter.ino     ← Upload to glove Arduino
-├── receiver/
-│   └── receiver.ino        ← Upload to car Arduino
-├── Image1                  ← Transmitter glove photo
-├── Image2                  ← Receiver car photo
-├── Video                   ← Demo video
-├── README.md
-└── LICENSE
-```
 
 ---
 
